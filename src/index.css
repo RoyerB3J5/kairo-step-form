@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@font-face {
+  font-family: "Kaleko105";
+  src: url("/fonts/kaleko105-book.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kaleko105";
+  src: url("/fonts/kaleko105-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kaleko105";
+  src: url("/fonts/kaleko105-black.woff2") format("woff2");
+  font-weight: 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "HelvelticaNeue";
+  src: url("/fonts/helvelticaneue-ligth.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "HelvelticaNeue";
+  src: url("/fonts/helvelticaneue-medium.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "HelvelticaNeue";
+  src: url("/fonts/helvelticaneue-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+:root {
+  background-color: #fff;
+  color: black;
+}
+
+body, #root {
+  font-family: "Kaleko105", "HelvelticaNeue";
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  overflow-x: hidden;
+}
+@theme{
+  --color-primary-light: #013565;
+  --color-primary-dark: #001d3d;
+  --color-secondary: #ffc300;
+  --color-background-prim: #eeeeee;
+  --color-text-secondary: #282828;
+  --color-background-sec: #dcdcdc;
+  --color-primary-bg: #0a4780;
+  --font-heveltica: "HelvelticaNeue", "Kaleko105", sans-serif;
+}
+
+.shadow-box{
+  box-shadow: -2px 2px 4px 0 #0000000d;
+}
