@@ -8,7 +8,7 @@ import type {
 import Footer from "../components/Footer";
 
 export default function Home() {
-  const [startForm, setStartForm] = useState(true);
+  const [startForm, setStartForm] = useState(false);
   const [_collected, setCollected] = useState<MultistepCollected>({});
   function handleNextZip(values: ZipStepFormValues) {
     setCollected((c) => ({ ...c, zip: values }));

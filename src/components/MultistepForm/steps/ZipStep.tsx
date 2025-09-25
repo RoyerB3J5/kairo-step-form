@@ -35,14 +35,14 @@ export default function ZipStep({ defaultValues, onNext }: Props) {
   }
   return (
     <section className=" flex flex-col justify-center items-center ">
-      <div className=" text-primary-light h-auto p-4 flex justify-center items-center flex-col gap-6 bg-background-prim">
+      <div className=" text-primary-light h-auto p-4 flex w-full justify-center items-center flex-col gap-6 bg-background-prim">
         <div className="w-full justify-start items-center">
           <Logo className="w-[220px] h-auto sm:w-[250px] sm:h-[42px]" />
         </div>
         <h1 className="text-[28px] leading-[120%] font-bold text-center">
           Impactful designs that will take your brand to the next level
         </h1>
-        <div className="overflow-hidden w-full h-auto max-h-[350px] mask-b-from-80% flex justify-center">
+        <div className="overflow-hidden w-full h-auto max-h-[350px] md:max-h-none mask-b-from-80% flex justify-center md:max-w-[20%]">
           <img
             src="/crop.png"
             alt="First image Kairo Signs"
@@ -61,7 +61,7 @@ export default function ZipStep({ defaultValues, onNext }: Props) {
         <form
           onSubmit={handleSubmit(onSubmit)}
           noValidate
-          className="flex justify-center items-center flex-col gap-2 w-full"
+          className="flex justify-center items-center flex-col gap-2 w-full max-w-[600px]"
         >
           <p className="text-[16px] font-bold leading-[24px] text-primary-light">
             What's your ZIP Code?
